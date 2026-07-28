@@ -32,5 +32,5 @@ jobs:
           pr-mode: false
           args: --baseline baseline.sarif.json
         env:
-          QODANA_TOKEN: ${{ secrets.QODANA_TOKEN_1451718847 }}
+          QODANA_TOKEN: ${{ secrets.QODANA_TOKEN }}
           QODANA_ENDPOINT: 'https://qodana.cloud'
