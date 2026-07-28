@@ -33,5 +33,5 @@ jobs:
           args: --baseline baseline.sarif.json, --apply-fixes
           push-fixes: pull-request
         env:
-          QODANA_TOKEN: ${{ secrets.QODANA_TOKEN_1451718847 }}
+          QODANA_TOKEN: ${{ secrets.QODANA_TOKEN }}
           QODANA_ENDPOINT: 'https://qodana.cloud'
